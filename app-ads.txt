@@ -1,4 +1,2 @@
-# app-ads.txt do desenvolvedor do Drone Strike.
-# Ao criar a conta AdMob, troque a linha abaixo pelo seu ID de publicador (AdMob → Configurações → Informações da conta)
-# e tire o "#" do começo. Formato: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# app-ads.txt — desenvolvedor do Drone Strike (Google AdMob)
+google.com, pub-5928748177610467, DIRECT, f08c47fec0942fa0
